@@ -1,0 +1,11 @@
+Python 3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+>>> 
+= RESTART: C:/Users/JENNITA/AppData/Local/Programs/Python/Python312/AI PYTHON PROGRAM/AI PP5.py
+Sensor Data : [24.5 25.1 26.3 27.  28.2 29.1 27.8 26.5 25.7 30.2]
+Mean : 27.04
+Median : 26.75
+Minimum : 24.5
+Maximum : 30.2
+Std. Dev. : 1.7
+Values above 28.0 : [28.2 29.1 30.2]
